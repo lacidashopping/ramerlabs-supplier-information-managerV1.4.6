@@ -6,6 +6,8 @@
 
 An enterprise-grade supply chain logistics management tool built for WordPress. **RamerLabs Supplier Info Manager** helps online store managers track wholesale supplier costs against active retail listings, maintain secure contact communication paths (via Telegram and WhatsApp), and automate matrix tasks with a secure filter-hook licensing engine.
 
+<img width="1419" height="746" alt="f93f285b-09de-420f-898f-cdc0eb37dbb7" src="https://github.com/user-attachments/assets/449812be-557a-4711-8a74-9eeb69fc4984" />
+
 ---
 
 ## ✨ Features
